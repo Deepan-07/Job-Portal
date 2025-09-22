@@ -1,0 +1,81 @@
+# Node modules (backend + frontend)
+node_modules/
+**/node_modules/
+
+# Build/output folders
+dist/
+build/
+client/build/
+server/dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.test
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Process and pid files
+pids
+*.pid
+*.seed
+
+# Coverage
+coverage/
+coverage-final.json
+nyc_output/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Mac/Linux swap files
+*.swp
+*~ 
+.cache/
+.parcel-cache/
+.cache-loader/
+.next/            # if you ever use Next.js
+dist/
+.tmp/
+
+# Database / data / local dev
+*.sqlite
+*.db
+dump/
+data/
+mongodb/
+mongo-data/
+
+# Package managers
+# (Usually do NOT ignore lockfiles like package-lock.json / yarn.lock unless intentionally)
+# package-lock.json
+# yarn.lock
+.pnpm-store/
+
+# Misc
+*.tgz
+*.log.*
+coverage/
+reports/
+
+# Optional: ignore compiled JS if you store sources (TypeScript)
+lib/
+*.tsbuildinfo
