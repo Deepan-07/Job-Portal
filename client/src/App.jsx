@@ -6,8 +6,8 @@ import Layout from './components/Layout/Layout';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Home from './pages/Home';
-import Jobs from './pages/Jobs';
-import Profile from './pages/Profile';
+import CandidateJobs from './pages/CandidateJobs';
+import CandidateProfile from './pages/CandidateProfile';
 import Network from './pages/Network';
 import Messages from './pages/Messages';
 
@@ -32,7 +32,7 @@ const App = () => {
           <Route path="/jobs" element={
             <ProtectedRoute>
               <Layout>
-                <Jobs />
+                <CandidateJobs />
               </Layout>
             </ProtectedRoute>
           } />
@@ -56,7 +56,7 @@ const App = () => {
           <Route path="/profile" element={
             <ProtectedRoute>
               <Layout>
-                <Profile />
+                <CandidateProfile />
               </Layout>
             </ProtectedRoute>
           } />

@@ -30,7 +30,7 @@ api.interceptors.request.use(
   }
 );
 
-const Profile = () => {
+const CandidateProfile = () => {
   const { user } = useAuth();
   const [activeTab, setActiveTab] = useState('profile');
   const [isEditing, setIsEditing] = useState(false);
@@ -1129,4 +1129,4 @@ const Post = ({ post, showActions }) => {
   );
 };
 
-export default Profile; 
+export default CandidateProfile; 

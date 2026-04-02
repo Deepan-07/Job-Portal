@@ -1,4 +1,11 @@
 {
+  "name": "job-portal",
+  "private": true,
+  "scripts": {
+    "start": "npm run start --workspaces",
+    "client": "cd client && npm start",
+    "server": "cd server && npm run dev"
+  },
   "dependencies": {
     "axios": "^1.9.0",
     "mongoose": "^8.15.1"

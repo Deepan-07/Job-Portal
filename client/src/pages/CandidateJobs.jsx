@@ -6,7 +6,7 @@ import OrganizationJobs from './OrganizationJobs';
 import { jobService } from '../services/networkService';
 import { API_URL } from '../services/networkService';
 
-const Jobs = () => {
+const CandidateJobs = () => {
   const { user } = useAuth();
   const [searchTerm, setSearchTerm] = useState('');
   const [filters, setFilters] = useState({
@@ -773,4 +773,4 @@ const JobListingCard = ({ title, location, duration, tags, postedDate, applicant
   );
 };
 
-export default Jobs; 
+export default CandidateJobs; 
